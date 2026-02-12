@@ -1,0 +1,13 @@
+package exercicios.pagamento;
+
+public abstract class Pagamento {
+    double valor;
+
+    public Pagamento(double valor) {
+        this.valor = valor;
+    }
+
+    public abstract void confirmarPagamento();
+}
+
+
